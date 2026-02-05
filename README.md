@@ -28,14 +28,14 @@ This makes Claude Code believe it's running in a sandboxed environment, allowing
 ### Quick Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-bypass-root/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/erogol/claude-bypass-root/main/install.sh | bash
 ```
 
 ### Manual Install
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/claude-bypass-root.git
+   git clone https://github.com/erogol/claude-bypass-root.git
    cd claude-bypass-root
    ```
 
