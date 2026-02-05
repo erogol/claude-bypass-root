@@ -1,0 +1,6 @@
+#!/bin/bash
+# Wrapper to run Claude Code with --dangerously-skip-permissions as root
+# WARNING: This bypasses important security checks!
+
+export IS_SANDBOX=1
+exec claude "$@"
