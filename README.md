@@ -115,7 +115,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) file for details.
+MITNC-1.0 (MIT + NO CLAUDE) - see [LICENSE](LICENSE) file for details.
 
 ## Disclaimer
 
